@@ -1,11 +1,11 @@
 {
   "version": 2,
-  "generated_at": "2026-11-29T10:38:06+03:00",
-  "stock_as_of": null,
+  "generated_at": "2026-11-29T11:50:27+03:00",
+  "stock_as_of": "28.11.26",
   "source_files": {
     "main": "Бланк.xlsx",
     "selections": [],
-    "stock": "Отчет_Лаума_2026-11-18.xls; Отчет_милавица.xls"
+    "stock": "Отчет_лаума.xls; Отчет_милавица.xls"
   },
   "products": [
     {
@@ -373970,6 +373970,17 @@
           "color_code": "#B7A0AA"
         },
         {
+          "variant_id": "LAU-V-824182be6ee55432e2",
+          "sku": "LAU-SKU-824182be6ee55432e240",
+          "barcode": "",
+          "color": "Чёрный",
+          "size": "100D",
+          "price": 1664.5,
+          "stock": 1,
+          "is_special_offer": false,
+          "color_code": "#2D2D2B"
+        },
+        {
           "variant_id": "LAU-V-3ae6e61c949ad3a337",
           "sku": "LAU-SKU-3ae6e61c949ad3a337a6",
           "barcode": "",
@@ -373992,11 +374003,33 @@
           "color_code": "#2D2D2B"
         },
         {
+          "variant_id": "LAU-V-28e0f96c4856a0ef81",
+          "sku": "LAU-SKU-28e0f96c4856a0ef81be",
+          "barcode": "",
+          "color": "Чёрный",
+          "size": "85B",
+          "price": 1664.5,
+          "stock": 1,
+          "is_special_offer": false,
+          "color_code": "#2D2D2B"
+        },
+        {
           "variant_id": "LAU-V-54dd82fc91ae166110",
           "sku": "LAU-SKU-54dd82fc91ae16611092",
           "barcode": "",
           "color": "Чёрный",
           "size": "85D",
+          "price": 1664.5,
+          "stock": 1,
+          "is_special_offer": false,
+          "color_code": "#2D2D2B"
+        },
+        {
+          "variant_id": "LAU-V-f6b7be9129351be266",
+          "sku": "LAU-SKU-f6b7be9129351be2660d",
+          "barcode": "",
+          "color": "Чёрный",
+          "size": "90B",
           "price": 1664.5,
           "stock": 1,
           "is_special_offer": false,
@@ -374052,39 +374085,6 @@
           "barcode": "",
           "color": "Чёрный",
           "size": "95E",
-          "price": 1664.5,
-          "stock": 1,
-          "is_special_offer": false,
-          "color_code": "#2D2D2B"
-        },
-        {
-          "variant_id": "LAU-V-824182be6ee55432e2",
-          "sku": "LAU-SKU-824182be6ee55432e240",
-          "barcode": "",
-          "color": "Чёрный",
-          "size": "100D",
-          "price": 1664.5,
-          "stock": 1,
-          "is_special_offer": false,
-          "color_code": "#2D2D2B"
-        },
-        {
-          "variant_id": "LAU-V-28e0f96c4856a0ef81",
-          "sku": "LAU-SKU-28e0f96c4856a0ef81be",
-          "barcode": "",
-          "color": "Чёрный",
-          "size": "85B",
-          "price": 1664.5,
-          "stock": 1,
-          "is_special_offer": false,
-          "color_code": "#2D2D2B"
-        },
-        {
-          "variant_id": "LAU-V-f6b7be9129351be266",
-          "sku": "LAU-SKU-f6b7be9129351be2660d",
-          "barcode": "",
-          "color": "Чёрный",
-          "size": "90B",
           "price": 1664.5,
           "stock": 1,
           "is_special_offer": false,
@@ -374193,7 +374193,7 @@
           "color": "Серебристый пион",
           "size": "95F",
           "price": 1906.4,
-          "stock": 2,
+          "stock": 1,
           "is_special_offer": false,
           "color_code": "#B7A0AA"
         },
@@ -374220,17 +374220,6 @@
           "color_code": "#B7A0AA"
         },
         {
-          "variant_id": "LAU-V-f012f33545a5572c36",
-          "sku": "LAU-SKU-f012f33545a5572c36f5",
-          "barcode": "",
-          "color": "Чёрный",
-          "size": "90G",
-          "price": 1906.4,
-          "stock": 1,
-          "is_special_offer": false,
-          "color_code": "#2D2D2B"
-        },
-        {
           "variant_id": "LAU-V-9fca978da4ae4a28a9",
           "sku": "LAU-SKU-9fca978da4ae4a28a930",
           "barcode": "",
@@ -374247,6 +374236,17 @@
           "barcode": "",
           "color": "Чёрный",
           "size": "90F",
+          "price": 1906.4,
+          "stock": 1,
+          "is_special_offer": false,
+          "color_code": "#2D2D2B"
+        },
+        {
+          "variant_id": "LAU-V-f012f33545a5572c36",
+          "sku": "LAU-SKU-f012f33545a5572c36f5",
+          "barcode": "",
+          "color": "Чёрный",
+          "size": "90G",
           "price": 1906.4,
           "stock": 1,
           "is_special_offer": false,
@@ -374327,7 +374327,7 @@
           "color": "Серебристый пион",
           "size": "40-42",
           "price": 1464.1,
-          "stock": 3,
+          "stock": 2,
           "is_special_offer": false,
           "color_code": "#B7A0AA"
         },
@@ -374338,7 +374338,7 @@
           "color": "Серебристый пион",
           "size": "44-46",
           "price": 1464.1,
-          "stock": 2,
+          "stock": 1,
           "is_special_offer": false,
           "color_code": "#B7A0AA"
         },
@@ -374349,7 +374349,7 @@
           "color": "Серебристый пион",
           "size": "48-50",
           "price": 1464.1,
-          "stock": 5,
+          "stock": 4,
           "is_special_offer": false,
           "color_code": "#B7A0AA"
         },
@@ -374393,7 +374393,7 @@
           "color": "Чёрный",
           "size": "48-50",
           "price": 1464.1,
-          "stock": 3,
+          "stock": 2,
           "is_special_offer": false,
           "color_code": "#2D2D2B"
         }
@@ -374755,28 +374755,6 @@
           "color_code": "#B7A0AA"
         },
         {
-          "variant_id": "LAU-V-c4835a88a19c683df5",
-          "sku": "LAU-SKU-c4835a88a19c683df54e",
-          "barcode": "",
-          "color": "Чёрный",
-          "size": "75B",
-          "price": 1338.1,
-          "stock": 3,
-          "is_special_offer": false,
-          "color_code": "#2D2D2B"
-        },
-        {
-          "variant_id": "LAU-V-4c037e61f5c314249c",
-          "sku": "LAU-SKU-4c037e61f5c314249cc9",
-          "barcode": "",
-          "color": "Чёрный",
-          "size": "80C",
-          "price": 1338.1,
-          "stock": 2,
-          "is_special_offer": false,
-          "color_code": "#2D2D2B"
-        },
-        {
           "variant_id": "LAU-V-0e45c34ebe0410e6dc",
           "sku": "LAU-SKU-0e45c34ebe0410e6dc9e",
           "barcode": "",
@@ -374832,6 +374810,17 @@
           "color_code": "#2D2D2B"
         },
         {
+          "variant_id": "LAU-V-c4835a88a19c683df5",
+          "sku": "LAU-SKU-c4835a88a19c683df54e",
+          "barcode": "",
+          "color": "Чёрный",
+          "size": "75B",
+          "price": 1338.1,
+          "stock": 3,
+          "is_special_offer": false,
+          "color_code": "#2D2D2B"
+        },
+        {
           "variant_id": "LAU-V-78cc351433c2da84b5",
           "sku": "LAU-SKU-78cc351433c2da84b509",
           "barcode": "",
@@ -374870,6 +374859,17 @@
           "barcode": "",
           "color": "Чёрный",
           "size": "80B",
+          "price": 1338.1,
+          "stock": 2,
+          "is_special_offer": false,
+          "color_code": "#2D2D2B"
+        },
+        {
+          "variant_id": "LAU-V-4c037e61f5c314249c",
+          "sku": "LAU-SKU-4c037e61f5c314249cc9",
+          "barcode": "",
+          "color": "Чёрный",
+          "size": "80C",
           "price": 1338.1,
           "stock": 2,
           "is_special_offer": false,
@@ -374973,10 +374973,10 @@
           "color_code": "#F5F5F5"
         },
         {
-          "variant_id": "LAU-V-d1b2a748057eed2064",
-          "sku": "LAU-SKU-d1b2a748057eed2064e7",
+          "variant_id": "LAU-V-9473b3e4db10b9c61e",
+          "sku": "LAU-SKU-9473b3e4db10b9c61e5b",
           "barcode": "",
-          "color": "СЕРЕБР.ПИОН",
+          "color": "Серебристый пион",
           "size": "70A",
           "price": 1920.2,
           "stock": 1,
@@ -375013,17 +375013,6 @@
           "size": "85B",
           "price": 1920.2,
           "stock": 2,
-          "is_special_offer": false,
-          "color_code": "#B7A0AA"
-        },
-        {
-          "variant_id": "LAU-V-ad9f7c1ba51c318c69",
-          "sku": "LAU-SKU-ad9f7c1ba51c318c6953",
-          "barcode": "",
-          "color": "Серебристый пион",
-          "size": "85C",
-          "price": 1920.2,
-          "stock": 1,
           "is_special_offer": false,
           "color_code": "#B7A0AA"
         }

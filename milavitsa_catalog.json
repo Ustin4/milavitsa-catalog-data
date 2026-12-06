@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "generated_at": "2026-12-06T11:59:39+03:00",
+  "generated_at": "2026-12-06T12:18:57+03:00",
   "stock_as_of": null,
   "source_files": {
     "main": "Бланк.xls",
@@ -151903,6 +151903,17 @@
           "color_code": "#B7A0AA"
         },
         {
+          "variant_id": "V-4e928daebaaf169e36",
+          "sku": "4812724300832",
+          "barcode": "4812724300832",
+          "color": "приглушенно-белый",
+          "size": "70-F-0",
+          "price": 1441.7,
+          "stock": 4,
+          "is_special_offer": false,
+          "color_code": "#B7A0AA"
+        },
+        {
           "variant_id": "V-31bf8e23cc12f97be3",
           "sku": "4812724300856",
           "barcode": "4812724300856",
@@ -152101,6 +152112,17 @@
           "color_code": "#F0E3C8"
         },
         {
+          "variant_id": "V-52e12bdb1d8cd9dfed",
+          "sku": "4812724301129",
+          "barcode": "4812724301129",
+          "color": "пастель",
+          "size": "70-F-0",
+          "price": 1441.7,
+          "stock": 4,
+          "is_special_offer": false,
+          "color_code": "#F0E3C8"
+        },
+        {
           "variant_id": "V-880e2d850ca798279b",
           "sku": "4812724301150",
           "barcode": "4812724301150",
@@ -152134,6 +152156,17 @@
           "color_code": "#B7A0AA"
         },
         {
+          "variant_id": "V-b20cfe0d0799f60bed",
+          "sku": "4812724301990",
+          "barcode": "4812724301990",
+          "color": "черный с нюдом",
+          "size": "70-F-0",
+          "price": 1441.7,
+          "stock": 4,
+          "is_special_offer": false,
+          "color_code": "#B7A0AA"
+        },
+        {
           "variant_id": "V-e287d1d90ca68d4f35",
           "sku": "4812724302270",
           "barcode": "4812724302270",
@@ -152145,11 +152178,33 @@
           "color_code": "#887B73"
         },
         {
+          "variant_id": "V-ff6bb2a7be3a34e887",
+          "sku": "4812724302287",
+          "barcode": "4812724302287",
+          "color": "лесной орех",
+          "size": "70-F-0",
+          "price": 1441.7,
+          "stock": 4,
+          "is_special_offer": false,
+          "color_code": "#887B73"
+        },
+        {
           "variant_id": "V-a5d6749766008cf52e",
           "sku": "4812724441528",
           "barcode": "4812724441528",
           "color": "кобальт/нюд",
           "size": "70-E-0",
+          "price": 1441.7,
+          "stock": 4,
+          "is_special_offer": false,
+          "color_code": "#38445F"
+        },
+        {
+          "variant_id": "V-7bc048665d52e3ba5a",
+          "sku": "4812724441535",
+          "barcode": "4812724441535",
+          "color": "кобальт/нюд",
+          "size": "70-F-0",
           "price": 1441.7,
           "stock": 4,
           "is_special_offer": false,
@@ -152354,6 +152409,17 @@
           "color_code": "#B06C6D"
         },
         {
+          "variant_id": "V-f3ac7f05c9d5a3e4ff",
+          "sku": "4812724442112",
+          "barcode": "4812724442112",
+          "color": "камелия/нюд",
+          "size": "70-F-0",
+          "price": 1441.7,
+          "stock": 4,
+          "is_special_offer": false,
+          "color_code": "#B06C6D"
+        },
+        {
           "variant_id": "V-ec9b02118af5447733",
           "sku": "4811773186862",
           "barcode": "4811773186862",
@@ -152392,6 +152458,17 @@
           "barcode": "4811773186893",
           "color": "пекан/нюд",
           "size": "70-E-0",
+          "price": 1441.7,
+          "stock": 4,
+          "is_special_offer": false,
+          "color_code": "#EFAD82"
+        },
+        {
+          "variant_id": "V-2d8be6518841fd980a",
+          "sku": "4811773186909",
+          "barcode": "4811773186909",
+          "color": "пекан/нюд",
+          "size": "70-F-0",
           "price": 1441.7,
           "stock": 4,
           "is_special_offer": false,
@@ -152579,6 +152656,17 @@
           "barcode": "4811773187333",
           "color": "ночной лес/нюд",
           "size": "70-E-0",
+          "price": 1441.7,
+          "stock": 4,
+          "is_special_offer": false,
+          "color_code": "#40545D"
+        },
+        {
+          "variant_id": "V-be472a2dbf08110d4a",
+          "sku": "4811773187340",
+          "barcode": "4811773187340",
+          "color": "ночной лес/нюд",
+          "size": "70-F-0",
           "price": 1441.7,
           "stock": 4,
           "is_special_offer": false,
@@ -152816,6 +152904,19 @@
           "barcode": "",
           "color": "божоле/нюд",
           "size": "70-E-0",
+          "price": 1441.7,
+          "stock": 2,
+          "is_special_offer": false,
+          "added_from_stock": true,
+          "price_inherited": true,
+          "color_code": "#B0474E"
+        },
+        {
+          "variant_id": "V-5c82e679f379ac9ce1",
+          "sku": "SKU-5c82e679f379",
+          "barcode": "",
+          "color": "божоле/нюд",
+          "size": "70-F-0",
           "price": 1441.7,
           "stock": 2,
           "is_special_offer": false,
